@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="7" y1="5" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#164E63"/>
+      <stop offset="0.55" stop-color="#0E7490"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="trim" x1="14" y1="16" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8E7B5"/>
+      <stop offset="1" stop-color="#D6B770"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg)"/>
+  <rect x="6" y="6" width="52" height="52" rx="14" stroke="url(#trim)" stroke-opacity="0.85" stroke-width="1.4"/>
+
+  <path d="M32 12.5C26.1 16.4 19.5 19 12.5 20.1V30.4C12.5 41.3 19.8 51.2 30.2 54.3L32 54.8L33.8 54.3C44.2 51.2 51.5 41.3 51.5 30.4V20.1C44.5 19 37.9 16.4 32 12.5Z" fill="#082F49" fill-opacity="0.7"/>
+  <path d="M32 16.2C27.2 19.4 21.8 21.5 16 22.6V30.3C16 39.5 22.2 47.8 31.1 50.4L32 50.7L32.9 50.4C41.8 47.8 48 39.5 48 30.3V22.6C42.2 21.5 36.8 19.4 32 16.2Z" stroke="url(#trim)" stroke-width="1.8"/>
+
+  <circle cx="32" cy="30.8" r="10.2" fill="#ECFEFF" fill-opacity="0.96"/>
+  <path d="M28.8 35.7H26.8V25.9H30.9C33.4 25.9 34.9 27.2 34.9 29.2C34.9 30.7 34 31.8 32.5 32.1L35.1 35.7H32.8L30.5 32.5H28.8V35.7ZM28.8 30.9H30.6C32 30.9 32.7 30.3 32.7 29.3C32.7 28.3 32 27.8 30.6 27.8H28.8V30.9Z" fill="#0C4A6E"/>
+</svg>
